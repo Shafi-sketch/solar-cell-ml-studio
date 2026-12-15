@@ -1,0 +1,41 @@
+Cell_architecture,Perovskite_composition_short_form,ETL_stack_sequence,HTL_stack_sequence,Backcontact_stack_sequence,Perovskite_deposition_procedure,JV_default_PCE,Anomaly_Score
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.56,-0.0373
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.26,-0.0345
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.54,-0.0322
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.49,-0.0322
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.36,-0.0312
+nip,CsFAMAPbBrI | BAPbBrI,TiO2-c | TiO2-mp,Spiro-MeOTAD | MoOx,IZO,Spin-coating,17.0,-0.028
+nip,CsCaPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,8.6,-0.0276
+nip,CsBaPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,9.0,-0.0276
+nip,CsPbSnBrI,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> CBD,11.33,-0.027
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.35,-0.026
+nip,CsPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,9.41,-0.0241
+nip,CsPbBr | FAPbBrI,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating | Spin-coating,7.37,-0.0239
+pin,CsSnBr,C60 | BCP,MoO3,Ag,Evaporation,0.04,-0.0227
+nip,CsPbTbBr,TiO2-c | TiO2-mp,SnS-np | NiO-np,Carbon,Spin-coating >> Spin-coating,9.44,-0.0212
+nip,CsPbTbBr,TiO2-c | TiO2-mp,SnS-np; ZnS-np | NiO-np,Carbon,Spin-coating >> Spin-coating,10.26,-0.0212
+pin,FASnI,PCBM-60 | BCP,PEDOT:PSS,Ag,Spin-coating,7.47,-0.0197
+pin,FASnI,PCBM-60 | BCP,PEDOT:PSS,Ag,Spin-coating,8.12,-0.0197
+nip,CsPbBrI,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> CBD,7.22,-0.0186
+nip,MASnBrI,TiO2-c | TiO2-mp | Al2O3-mp,none,Carbon,Drop-infiltration,0.81,-0.0186
+nip,CsAgBiBr,TiO2-c,P3HT,Cu,Spin-coating,1.29,-0.0177
+nip,CsAgBiBr,TiO2-c,P3HT,Cu,Spin-coating,1.91,-0.0177
+nip,CsPbBr,TiO2-c,none,Carbon,Spin-coating >> CBD,5.3,-0.0177
+nip,CsPbZnBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,5.67,-0.0175
+nip,CsPbZnBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,6.59,-0.0175
+nip,CsPbZnBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,7.66,-0.0175
+nip,FAMAPbBrI | (HTAB)FAMAPbBrI,TiO2-c | TiO2-mp,P3HT,Au,Spin-coating >> Spin-coating,22.8,-0.0173
+nip,BAKBiTeO,TiO2-mp,I2-electrolyte,Pt | FTO,Drop-infiltration,0.02,-0.0164
+nip,BAKBiTeO,TiO2-mp,I2-electrolyte,Pt | FTO,Drop-infiltration,0.0,-0.0164
+nip,CsPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,9.17,-0.0163
+nip,FAMAPbBrI | DAPbI,TiO2-c | TiO2-mp,DAI | DM,Au,Spin-coating >> Spin-coating,21.89,-0.0162
+nip,CsPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,9.94,-0.0159
+nip,CsPbBr,TiO2-c | TiO2-mp,none,Carbon,Spin-coating >> Spin-coating,9.53,-0.0159
+nip,(C6H4NH2)CuBrI,ZnO-c | ZnO-mp | ZrO2-mp,none,Carbon,Drop-infiltration,0.63,-0.0158
+pin,LaYS,CdS,none,ITO,Sputtering >> Sulfurization,0.0,-0.0152
+nip,CsPbBrI,SnO2-np,none,Carbon,Spin-coating,10.44,-0.0148
+pin,CsPbBrI,Ca | C60,TAPC | MoO3; TAPC,MoO3 | Ag,Co-evaporation,9.8,-0.0141
+nip,CsAgBiBr,TiO2-c,Spiro-MeOTAD,Au,Spin-coating,1.38,-0.014
+pin,CsPbBrI,PCBM-60 | C60 | BCP,P3CT,Ag,Spin-coating,12.84,-0.014
+pin,CsPbBrI,PCBM-60 | C60 | BCP,P3CT,Ag,Spin-coating,10.38,-0.014
+nip,CsPbBr | CsPbBr,Graphene-QDs,none,Carbon,Spin-coating >> Spin-coating >> Spin-coating,4.1,-0.0139
